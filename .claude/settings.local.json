@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(docker exec portalpro_app:*)",
+      "Bash(xargs grep:*)",
+      "Bash(xargs cat:*)",
+      "Bash(python3 -c \"import sys,json; routes=json.load\\(sys.stdin\\); [print\\(r.get\\('uri',''\\)\\) for r in routes if 'backoffice' in r.get\\('uri',''\\)]\")",
+      "Bash(cat /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Providers/*.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Filament/Pages/Auth/Login.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Providers/AppServiceProvider.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Providers/Filament/BackofficePanelProvider.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Filament/Resources/UserResource.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Models/User.php)",
+      "WebFetch(domain:filamentphp.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(composer show:*)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/app/Filament/Resources/MasterVendorResource.php)",
+      "Bash(php -l /Users/halfirzzha/Documents/VStudio/Local-Code/Master/PortalPro-SGI/config/filament-export.php)",
+      "Bash(composer require:*)",
+      "Bash(php -l app/Providers/Filament/BackofficePanelProvider.php)",
+      "Bash(php -l app/Providers/Filament/PublicVendorPanelProvider.php)",
+      "Bash(php -l app/Filament/Resources/MasterVendorResource.php)",
+      "Bash(php -l app/Filament/Public/Pages/PublicVendorRegistrationPage.php)",
+      "Bash(grep -rn \"class Filament\\\\|Plugin\\\\|ServiceProvider\" vendor/asmit/filament-upload/src/*.php)",
+      "Bash(grep:*)",
+      "Bash(curl -s http://127.0.0.1:8000/vendor-registration)",
+      "Bash(python3 -c \" import sys, re html = sys.stdin.read\\(\\) idx = html.find\\('--cols-lg: repeat\\(12'\\) if idx > 0: chunk = html[idx:idx+4000] print\\(chunk\\) \")",
+      "Bash(curl -s \"http://127.0.0.1:8000/js/filament/forms/components/select.js?v=3.3.50.0\")",
+      "Bash(curl -s \"http://127.0.0.1:8000/css/filament/forms/forms.css?v=3.3.50.0\")",
+      "Bash(php:*)",
+      "Bash(docker compose exec:*)",
+      "Bash(find:*)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

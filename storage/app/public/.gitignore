@@ -1,0 +1,8 @@
+*
+!.gitignore
+!backoffice/
+!backoffice/branding/
+!backoffice/branding/.gitkeep
+!backoffice/avatar/
+!backoffice/avatar/avatar-putra.png
+!backoffice/avatar/avatar-putri.png

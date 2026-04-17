@@ -1,0 +1,19 @@
+<?php declare(strict_types = 1);
+
+// osfsl-/app/vendor/composer/../filament/forms/src/Components/Concerns/InteractsWithToolbarButtons.php-presentSymbols
+return \PHPStan\Cache\CacheItem::__set_state(array(
+   'variableKey' => 'v2-5a99c7602f16764d36204623a68539f7f0ef6857b1b169a22b3dab13686d2d0a-8.4.20',
+   'data' => 
+  array (
+    'classes' => 
+    array (
+      'filament\\forms\\components\\concerns\\interactswithtoolbarbuttons' => true,
+    ),
+    'functions' => 
+    array (
+    ),
+    'constants' => 
+    array (
+    ),
+  ),
+));

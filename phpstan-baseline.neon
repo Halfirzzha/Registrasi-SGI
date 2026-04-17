@@ -1,0 +1,433 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Parameter \#1 \$model of method Spatie\\Activitylog\\ActivityLogger\:\:performedOn\(\) expects Illuminate\\Database\\Eloquent\\Model, Illuminate\\Contracts\\Auth\\Authenticatable given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Filament/Pages/Auth/Login.php
+
+		-
+			message: '#^Parameter \#1 \$modelOrId of method Spatie\\Activitylog\\ActivityLogger\:\:causedBy\(\) expects Illuminate\\Database\\Eloquent\\Model\|int\|string\|null, Illuminate\\Contracts\\Auth\\Authenticatable given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Filament/Pages/Auth/Login.php
+
+		-
+			message: '#^Call to function method_exists\(\) with Illuminate\\Contracts\\Auth\\CanResetPassword and ''notify'' will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: app/Filament/Pages/Auth/PasswordReset/RequestPasswordReset.php
+
+		-
+			message: '#^Access to an undefined property App\\Filament\\Public\\Pages\\PublicVendorRegistrationPage\:\:\$form\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Filament/Public/Pages/PublicVendorRegistrationPage.php
+
+		-
+			message: '#^Property App\\Filament\\Public\\Pages\\PublicVendorRegistrationPage\:\:\$data type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Filament/Public/Pages/PublicVendorRegistrationPage.php
+
+		-
+			message: '#^Access to an undefined property App\\Filament\\Public\\Pages\\VendorRegistrationSuccessPage\:\:\$form\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Filament/Public/Pages/VendorRegistrationSuccessPage.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\MasterVendor\:\:\$phone\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Method App\\Filament\\Resources\\MasterVendorResource\:\:getEloquentQuery\(\) return type with generic class Illuminate\\Database\\Eloquent\\Builder does not specify its types\: TModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<\(int\|string\),Illuminate\\Database\\Eloquent\\Model\>\:\:each\(\) expects callable\(Illuminate\\Database\\Eloquent\\Model, int\|string\)\: mixed, Closure\(App\\Models\\MasterVendor\)\: bool given\.$#'
+			identifier: argument.type
+			count: 3
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Static method App\\Filament\\Resources\\MasterVendorResource\:\:extractFirstExistingMediaPath\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Static method App\\Filament\\Resources\\MasterVendorResource\:\:isNewWithin24Hours\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Static method App\\Filament\\Resources\\MasterVendorResource\:\:publicStorageUrl\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource.php
+
+		-
+			message: '#^Offset ''registration_source'' on non\-empty\-array on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Filament/Resources/MasterVendorResource/Pages/CreateMasterVendor.php
+
+		-
+			message: '#^Call to an undefined method Filament\\Actions\\StaticAction\:\:timelineIcons\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Filament/Resources/UserResource.php
+
+		-
+			message: '#^Call to an undefined method Filament\\Forms\\Components\\FileUpload\:\:hdOptimizedWebp\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Filament/Resources/UserResource.php
+
+		-
+			message: '#^Cannot call method format\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Filament/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$avatar\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Filament/Resources/UserResource/Pages/EditUser.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>avatar" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Filament/Resources/UserResource/Pages/EditUser.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:normalizeStringArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:rules\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:sanitize\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:sanitize\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:sanitizeFleetDetails\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Method App\\Http\\Requests\\VendorRegistrationRequest\:\:sanitizePicDetails\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Static method App\\Http\\Requests\\VendorRegistrationRequest\:\:normalizePhone\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Static method App\\Http\\Requests\\VendorRegistrationRequest\:\:sanitizeHtml\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: app/Http/Requests/VendorRegistrationRequest.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\MasterVendor\:\:\$npwp_file_path\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:additionalDocuments\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:bankAccountHolder\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:code\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:fleetDetails\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:legalDocumentFiles\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:monitoringMethods\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:normalizeFleetDetails\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:normalizePicDetails\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:normalizeStoragePathArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:normalizeStringArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:npwpFilePath\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:phone\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:picDetails\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:serviceTypes\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:supportCustomers\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Method App\\Models\\MasterVendor\:\:workAreas\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Offset 1 on array\{list\<string\>, list\<non\-empty\-string\>\} on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Unsafe usage of new static\(\)\.$#'
+			identifier: new.static
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type Illuminate\\Http\\Request\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 3
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Models/MasterVendor.php
+
+		-
+			message: '#^Class App\\Models\\User uses generic trait Illuminate\\Database\\Eloquent\\Factories\\HasFactory but does not specify its types\: TFactory$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:avatar\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:password\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:phoneNumber\(\) return type with generic class Illuminate\\Database\\Eloquent\\Casts\\Attribute does not specify its types\: TGet, TSet$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^The @use tag of class App\\Models\\User describes Illuminate\\Database\\Eloquent\\Factories\\HasFactory but the class uses Rmsramos\\Activitylog\\Traits\\HasCustomActivityResource\.$#'
+			identifier: generics.wrongParent
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type Illuminate\\Http\\Request\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 3
+			path: app/Models/User.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Negated boolean expression is always true\.$#'
+			identifier: booleanNot.alwaysTrue
+			count: 1
+			path: app/Providers/AppServiceProvider.php
+
+		-
+			message: '#^Call to an undefined method Filament\\Forms\\Components\\FileUpload\:\:isSpatieComponent\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Call to an undefined method Filament\\Forms\\Components\\FileUpload\:\:processAndStoreImage\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Call to an undefined method Filament\\Forms\\Components\\FileUpload\:\:processAndStoreSpatie\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Cannot call method getCollection\(\) on class\-string\|object\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Cannot call method getDiskName\(\) on class\-string\|object\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Method App\\Support\\Filament\\FilamentImageOptimizer\:\:getHookedComponentsStore\(\) return type with generic class WeakMap does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Method App\\Support\\Filament\\FilamentImageOptimizer\:\:getSettings\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Method App\\Support\\Filament\\FilamentImageOptimizer\:\:getSettingsStore\(\) return type with generic class WeakMap does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Property App\\Support\\Filament\\FilamentImageOptimizer\:\:\$hookedComponents with generic class WeakMap does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Property App\\Support\\Filament\\FilamentImageOptimizer\:\:\$settings with generic class WeakMap does not specify its types\: TKey, TValue$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between non\-falsy\-string and '''' will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Undefined variable\: \$this$#'
+			identifier: variable.undefined
+			count: 49
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Variable \$this in PHPDoc tag @var does not exist\.$#'
+			identifier: varTag.variableNotFound
+			count: 9
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Variable \$this in PHPDoc tag @var does not match assigned variable \$settings\.$#'
+			identifier: varTag.differentVariable
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Variable \$this in PHPDoc tag @var does not match assigned variable \$storeMethod\.$#'
+			identifier: varTag.differentVariable
+			count: 1
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 5
+			path: app/Support/Filament/FilamentImageOptimizer.php
+
+		-
+			message: '#^Class Spatie\\MediaLibraryPro\\Models\\TemporaryUpload not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: config/media-library.php

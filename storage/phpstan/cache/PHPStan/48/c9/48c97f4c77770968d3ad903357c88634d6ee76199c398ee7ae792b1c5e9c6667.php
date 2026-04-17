@@ -1,0 +1,19 @@
+<?php declare(strict_types = 1);
+
+// osfsl-/app/vendor/composer/../laravel/octane/src/Events/WorkerErrorOccurred.php-presentSymbols
+return \PHPStan\Cache\CacheItem::__set_state(array(
+   'variableKey' => 'v2-e7fa920cef2f43b8517d1d63f7da4ee59485f05936268dcb4ab0787204b83bd6-8.4.20',
+   'data' => 
+  array (
+    'classes' => 
+    array (
+      'laravel\\octane\\events\\workererroroccurred' => true,
+    ),
+    'functions' => 
+    array (
+    ),
+    'constants' => 
+    array (
+    ),
+  ),
+));
